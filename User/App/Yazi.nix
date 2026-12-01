@@ -9,12 +9,6 @@
 let
   colors = import ../Themes/${userSettings.theme}/Colors.nix;
 
-  yazi-plugins = pkgs.fetchFromGitHub {
-    owner = "yazi-rs";
-    repo = "plugins";
-    rev = "main";
-    hash = "sha256-7vsqHvdNimH/YVWegfAo7DfJ+InDr3a1aNU0f+gjcdw=";
-  };
 in
 {
   imports = [

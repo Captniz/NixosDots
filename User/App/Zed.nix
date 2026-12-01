@@ -37,6 +37,7 @@
       "toml"
       "nix"
       "rust-snippets"
+      "color-highlight"
     ];
     userKeymaps = [
       {
@@ -328,7 +329,7 @@
       semantic_tokens = "off";
       lsp_results_location = "multi_buffer";
       middle_click_paste = false;
-      lsp_document_colors = "inlay";
+      lsp_document_colors = "background";
       completion_menu_scrollbar = "always";
       relative_line_numbers = "disabled";
       edit_predictions = {

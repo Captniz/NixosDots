@@ -25,6 +25,7 @@
       "storage"
       "rkit"
       "lp"
+      "gamemode"
       "scanner"
     ];
     shell = pkgs.zsh;
