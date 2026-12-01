@@ -53,15 +53,19 @@
 
     ############ Disabled programs ( Mostly for gaining space )
 
-    #hakuneko # Manga Downloader
+    # hakuneko # Manga Downloader
     # android-studio # Android IDE
     # heroic # Game client
     # dia # Diagram editor
-    #lutris # Game client
+    # lutris # Game client
     # jetbrains.idea # IDE
     # vscode # Code editor
 
     ########### Testing
+
+    blender
+    material-maker
+    umu-launcher
 
     ########### Temporary
 
@@ -150,6 +154,7 @@
     glib # C library
     kdePackages.qtdeclarative
     libinput # Input library
+    alsa-lib
     alsa-utils # Audio utilities
     webkitgtk_6_0 # Webkit
     dxvk # DirectX to Vulkan translation layer
@@ -189,6 +194,7 @@
     grim # Screenshot tool
     ripgrep # Text searcher
     woeusb # Windows USB creator
+    nix-du # Disk usage analyzer
     exiftool # EXIF metadata editor
     fd # Find utility
     glow # Markdown previewer
@@ -249,7 +255,7 @@
     rofi # App launcher
     obsidian # Note taking app
     cider-2 # Apple Music client
-    unityhub # Unity IDE
+    godot
     libreoffice-qt-stable # Office suite
     qbittorrent # Torrent client
     zoom-us # Video conferencing
